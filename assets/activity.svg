@@ -5,7 +5,9 @@
   <circle cx="44" cy="24" r="5.5" fill="#ffbd2e" />
   <circle cx="62" cy="24" r="5.5" fill="#27c93f" />
   <text x="32" y="64" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="700" fill="#e6edf3"><tspan fill="#8b949e">$</tspan> git log --since=26.weeks</text>
-  <rect x="262" y="51" width="8.5" height="16" rx="1" fill="#3fb950" />
+  <rect x="262" y="51" width="8.5" height="16" rx="1.2" fill="#3fb950">
+    <animate attributeName="opacity" values="0.95;0.95;0.08;0.08;0.95" keyTimes="0;0.49;0.5;0.99;1" calcMode="discrete" dur="1.05s" repeatCount="indefinite" />
+  </rect>
   <rect x="32" y="94" width="14" height="14" rx="3" fill="#161b22" />
   <rect x="32" y="112" width="14" height="14" rx="3" fill="#161b22" />
   <rect x="32" y="130" width="14" height="14" rx="3" fill="#161b22" />
@@ -195,6 +197,6 @@
     <text x="0" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#e6edf3">8 days</text>
 
     <text x="0" y="94" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1.5" fill="#8b949e">COMMITS THIS YEAR</text>
-    <text x="0" y="115" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#e6edf3">92</text>
+    <text x="0" y="115" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#e6edf3">93</text>
   </g>
 </svg>

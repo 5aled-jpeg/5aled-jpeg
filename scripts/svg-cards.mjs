@@ -63,6 +63,97 @@ function formatCompact(n) {
   return n.toLocaleString('en-US');
 }
 
+function renderBlinkingCursor(x, y, width = 8, height = 15, extraInner = '') {
+  return `<rect x="${x}" y="${y}" width="${width}" height="${height}" rx="1.2" fill="#3fb950">
+    <animate attributeName="opacity" values="0.95;0.95;0.08;0.08;0.95" keyTimes="0;0.49;0.5;0.99;1" calcMode="discrete" dur="1.05s" repeatCount="indefinite" />${extraInner}
+  </rect>`;
+}
+
+/**
+ * Builds a pure-SVG SMIL animation where multiple commands type in char-by-char,
+ * pause, and backspace out char-by-char while the cursor tracks the end.
+ */
+function renderInteractivePrompt({ x, y, prefix, commands, fontSize = 13, charW = 7.8 }) {
+  const cmdStartX = x + prefix.length * charW;
+  const slotDur = 4.2; // seconds per command cycle
+  const totalDur = slotDur * commands.length;
+
+  const cursorXValues = [];
+  const cursorKeyTimes = [];
+  const commandElements = [];
+
+  commands.forEach((cmd, idx) => {
+    const slotStart = idx * slotDur;
+    const len = cmd.length;
+    const typeTime = 0.72;
+    const holdTime = 2.05;
+    const eraseTime = 0.55;
+
+    const clipWidths = [];
+    const clipTimes = [];
+
+    // Type in character by character
+    for (let i = 0; i <= len; i++) {
+      const t = (slotStart + (i / len) * typeTime) / totalDur;
+      const w = Number((i * charW).toFixed(1));
+      clipWidths.push(w);
+      clipTimes.push(Number(t.toFixed(4)));
+      cursorXValues.push(Number((cmdStartX + w + 2).toFixed(1)));
+      cursorKeyTimes.push(Number(t.toFixed(4)));
+    }
+
+    // Hold at full width, then backspace character by character
+    const eraseStart = slotStart + typeTime + holdTime;
+    for (let i = len; i >= 0; i--) {
+      const t = (eraseStart + ((len - i) / len) * eraseTime) / totalDur;
+      const w = Number((i * charW).toFixed(1));
+      clipWidths.push(w);
+      clipTimes.push(Number(t.toFixed(4)));
+      cursorXValues.push(Number((cmdStartX + w + 2).toFixed(1)));
+      cursorKeyTimes.push(Number(t.toFixed(4)));
+    }
+
+    // Ensure full-cycle keyTimes span [0, 1] cleanly
+    const fullWidths = [...clipWidths];
+    const fullTimes = [...clipTimes];
+    if (fullTimes[0] > 0) {
+      fullWidths.unshift(0);
+      fullTimes.unshift(0);
+    }
+    if (fullTimes[fullTimes.length - 1] < 1) {
+      fullWidths.push(0);
+      fullTimes.push(1);
+    }
+
+    const clipId = `cmd-clip-${idx}`;
+    commandElements.push(`
+  <defs>
+    <clipPath id="${clipId}">
+      <rect x="${cmdStartX.toFixed(1)}" y="${y - 14}" width="0" height="20">
+        <animate attributeName="width" values="${fullWidths.join(';')}" keyTimes="${fullTimes.join(';')}" calcMode="discrete" dur="${totalDur}s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+  </defs>
+  <text x="${cmdStartX.toFixed(1)}" y="${y}" clip-path="url(#${clipId})" font-family="${MONO_FONT}" font-size="${fontSize}" fill="#e6edf3">${escXml(cmd)}</text>`);
+  });
+
+  if (cursorKeyTimes[0] > 0) {
+    cursorXValues.unshift(Number((cmdStartX + 2).toFixed(1)));
+    cursorKeyTimes.unshift(0);
+  }
+  if (cursorKeyTimes[cursorKeyTimes.length - 1] < 1) {
+    cursorXValues.push(Number((cmdStartX + 2).toFixed(1)));
+    cursorKeyTimes.push(1);
+  }
+
+  const cursorMoveAnim = `\n    <animate attributeName="x" values="${cursorXValues.join(';')}" keyTimes="${cursorKeyTimes.join(';')}" calcMode="discrete" dur="${totalDur}s" repeatCount="indefinite" />`;
+
+  return `
+  <text x="${x}" y="${y}" font-family="${MONO_FONT}" font-size="${fontSize}" fill="#58a6ff">${escXml(prefix)}</text>
+${commandElements.join('\n')}
+  ${renderBlinkingCursor(Number((cmdStartX + 2).toFixed(1)), y - 12, 8, 15, cursorMoveAnim)}`;
+}
+
 /**
  * Generates the Neofetch terminal card SVG.
  */
@@ -163,8 +254,14 @@ export function renderNeofetchSvg({
   <text x="26" y="38" font-family="${MONO_FONT}" font-size="13" fill="#58a6ff">${escXml(username)}@github:~$ <tspan fill="#e6edf3">neofetch</tspan></text>
 ${asciiSvg}
 ${parts.join('\n')}
-  <text x="26" y="${height - 22}" font-family="${MONO_FONT}" font-size="13" fill="#58a6ff">${escXml(username)}@github:~$</text>
-  <rect x="${26 + (`${username}@github:~$ `.length) * 7.8}" y="${height - 33}" width="7.5" height="14" rx="1" fill="#3fb950" opacity="0.85" />
+${renderInteractivePrompt({
+  x: 26,
+  y: height - 22,
+  prefix: `${username}@github:~$ `,
+  commands: ['whoami', 'ls ~/projects', 'git status'],
+  fontSize: 13,
+  charW: 7.8,
+})}
 </svg>
 `;
 }
@@ -204,6 +301,7 @@ export function renderProjectsSvg(projects) {
   <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="12" fill="#0d1117" stroke="#262c36" stroke-width="1" />
   ${renderTrafficLights()}
   <text x="32" y="64" font-family="${MONO_FONT}" font-size="13.5" font-weight="700" fill="#e6edf3"><tspan fill="#8b949e">$</tspan> ls ~/projects</text>
+  ${renderBlinkingCursor(164, 51, 8.5, 16)}
 ${rowsSvg}
 </svg>
 `;
@@ -241,7 +339,7 @@ export function renderLanguagesSvg(languages) {
   <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="12" fill="#0d1117" stroke="#262c36" stroke-width="1" />
   ${renderTrafficLights()}
   <text x="32" y="64" font-family="${MONO_FONT}" font-size="13.5" font-weight="700" fill="#e6edf3"><tspan fill="#8b949e">$</tspan> cat languages.txt</text>
-  <rect x="196" y="51" width="8.5" height="16" rx="1" fill="#3fb950" />
+  ${renderBlinkingCursor(196, 51, 8.5, 16)}
 ${rowsSvg}
 </svg>
 `;
@@ -278,7 +376,7 @@ export function renderActivitySvg({ weeks, currentStreak, longestStreak, totalCo
   <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="12" fill="#0d1117" stroke="#262c36" stroke-width="1" />
   ${renderTrafficLights()}
   <text x="32" y="64" font-family="${MONO_FONT}" font-size="13.5" font-weight="700" fill="#e6edf3"><tspan fill="#8b949e">$</tspan> git log --since=26.weeks</text>
-  <rect x="262" y="51" width="8.5" height="16" rx="1" fill="#3fb950" />
+  ${renderBlinkingCursor(262, 51, 8.5, 16)}
 ${cellsSvg.join('\n')}
   <g transform="translate(${statsX}, 102)">
     <text x="0" y="0" font-family="${MONO_FONT}" font-size="10.5" letter-spacing="1.5" fill="#8b949e">STREAK</text>
