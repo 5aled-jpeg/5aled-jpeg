@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="364" viewBox="0 0 880 364" fill="none">
+  <rect x="0.5" y="0.5" width="879" height="363" rx="12" fill="#0d1117" stroke="#262c36" stroke-width="1" />
+  
+  <circle cx="26" cy="24" r="5.5" fill="#ff5f56" />
+  <circle cx="44" cy="24" r="5.5" fill="#ffbd2e" />
+  <circle cx="62" cy="24" r="5.5" fill="#27c93f" />
+  <text x="32" y="64" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="700" fill="#e6edf3"><tspan fill="#8b949e">$</tspan> ls ~/projects</text>
+
+  <g>
+    <text x="32" y="112" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#3fb950">drwx</text>
+    
+  <g transform="translate(92, 99)">
+    <rect width="18" height="18" rx="4" fill="#f1e05a" />
+    <text x="9" y="12.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#0d1117">JS</text>
+  </g>
+    <text x="122" y="112" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#58a6ff">shoes-store/</text>
+    <text x="305" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b949e">Interactive 3D shoe showcase with R3F &amp; GSAP</text>
+    <text x="848" y="112" text-anchor="end" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#3fb950">★ 0</text>
+    <line x1="28" y1="130" x2="852" y2="130" stroke="#1b2028" stroke-width="1" />
+  </g>
+
+  <g>
+    <text x="32" y="156" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#3fb950">drwx</text>
+    
+  <g transform="translate(92, 143)">
+    <rect width="18" height="18" rx="4" fill="#f1e05a" />
+    <text x="9" y="12.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#0d1117">JS</text>
+  </g>
+    <text x="122" y="156" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#58a6ff">classic-cars/</text>
+    <text x="305" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b949e">Luxury classic cars showcase with GSAP motion</text>
+    <text x="848" y="156" text-anchor="end" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#3fb950">★ 0</text>
+    <line x1="28" y1="174" x2="852" y2="174" stroke="#1b2028" stroke-width="1" />
+  </g>
+
+  <g>
+    <text x="32" y="200" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#3fb950">drwx</text>
+    
+  <g transform="translate(92, 187)">
+    <rect width="18" height="18" rx="4" fill="#3178c6" />
+    <text x="9" y="12.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#ffffff">TS</text>
+  </g>
+    <text x="122" y="200" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#58a6ff">cinema-website-/</text>
+    <text x="305" y="200" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b949e">Murdjadjo Cinema 3D web experience &amp; booking UI</text>
+    <text x="848" y="200" text-anchor="end" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#3fb950">★ 0</text>
+    <line x1="28" y1="218" x2="852" y2="218" stroke="#1b2028" stroke-width="1" />
+  </g>
+
+  <g>
+    <text x="32" y="244" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#3fb950">drwx</text>
+    
+  <g transform="translate(92, 231)">
+    <rect width="18" height="18" rx="4" fill="#f1e05a" />
+    <text x="9" y="12.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#0d1117">JS</text>
+  </g>
+    <text x="122" y="244" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#58a6ff">my-porfolio/</text>
+    <text x="305" y="244" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b949e">Interactive macOS desktop simulation in React</text>
+    <text x="848" y="244" text-anchor="end" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#3fb950">★ 0</text>
+    <line x1="28" y1="262" x2="852" y2="262" stroke="#1b2028" stroke-width="1" />
+  </g>
+
+  <g>
+    <text x="32" y="288" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#3fb950">drwx</text>
+    
+  <g transform="translate(92, 275)">
+    <rect width="18" height="18" rx="4" fill="#3178c6" />
+    <text x="9" y="12.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#ffffff">TS</text>
+  </g>
+    <text x="122" y="288" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#58a6ff">leads-generation/</text>
+    <text x="305" y="288" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b949e">Google Maps lead generation &amp; extraction tool</text>
+    <text x="848" y="288" text-anchor="end" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#3fb950">★ 0</text>
+    <line x1="28" y1="306" x2="852" y2="306" stroke="#1b2028" stroke-width="1" />
+  </g>
+
+  <g>
+    <text x="32" y="332" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#3fb950">drwx</text>
+    
+  <g transform="translate(92, 319)">
+    <rect width="18" height="18" rx="4" fill="#3178c6" />
+    <text x="9" y="12.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#ffffff">TS</text>
+  </g>
+    <text x="122" y="332" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#58a6ff">PlaySync/</text>
+    <text x="305" y="332" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b949e">Game Room client &amp; PS5 session management app</text>
+    <text x="848" y="332" text-anchor="end" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#3fb950">★ 0</text>
+    
+  </g>
+</svg>

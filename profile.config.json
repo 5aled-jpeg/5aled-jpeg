@@ -1,0 +1,42 @@
+{
+  "username": "5aled-jpeg",
+  "name": "Khaled",
+  "role": "Creative & Full-Stack Developer",
+  "host": "GitHub · Vercel · Web",
+  "location": "Earth",
+  "about": [
+    "Building interactive 3D web experiences, macOS-style",
+    "interfaces, and full-stack TypeScript applications."
+  ],
+  "website": "",
+  "asciiCrop": {
+    "x": 0.23,
+    "y": 0.26,
+    "w": 0.54,
+    "h": 0.58
+  },
+  "featuredRepos": [
+    "shoes-store",
+    "classic-cars",
+    "cinema-website-",
+    "my-porfolio",
+    "leads-generation",
+    "PlaySync"
+  ],
+  "repoDescriptions": {
+    "shoes-store": "Interactive 3D shoe showcase with R3F & GSAP",
+    "classic-cars": "Luxury classic cars showcase with GSAP motion",
+    "cinema-website-": "Murdjadjo Cinema 3D web experience & booking UI",
+    "my-porfolio": "Interactive macOS desktop simulation in React",
+    "leads-generation": "Google Maps lead generation & extraction tool",
+    "PlaySync": "Game Room client & PS5 session management app",
+    "Beatly": "Interactive music player & draggable playlist app",
+    "Vibespace": "Modern web experience built with TypeScript",
+    "music-playlist": "Interactive music playlist web application"
+  },
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/5aled-jpeg" },
+    { "label": "Repositories", "url": "https://github.com/5aled-jpeg?tab=repositories" },
+    { "label": "Portfolio Repo", "url": "https://github.com/5aled-jpeg/my-porfolio" }
+  ]
+}
