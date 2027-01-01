@@ -67,14 +67,14 @@
 
   <text x="342" y="340" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#58a6ff"><tspan fill="#484f58">.</tspan> Projects:</text>
   <line x1="429.4" y1="336.5" x2="685.2" y2="336.5" stroke="#3b434b" stroke-width="1.2" stroke-dasharray="1.5 5.5" />
-  <text x="852" y="340" text-anchor="end" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#e6edf3">12 public repositories</text>
+  <text x="852" y="340" text-anchor="end" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#e6edf3">13 public repositories</text>
 
   <text x="342" y="372" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#58a6ff">GitHub Stats</text>
   <line x1="438.6" y1="368" x2="852" y2="368" stroke="#30363d" stroke-width="1" stroke-dasharray="4 3" />
 
   <text x="342" y="393" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#58a6ff"><tspan fill="#484f58">.</tspan> Repos:</text>
   <line x1="407.8" y1="389.5" x2="559.6" y2="389.5" stroke="#3b434b" stroke-width="1.2" stroke-dasharray="1.5 5.5" />
-  <text x="582" y="393" text-anchor="end" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#e6edf3">12</text>
+  <text x="582" y="393" text-anchor="end" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#e6edf3">13</text>
   <text x="597" y="393" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#30363d">|</text>
 
   <text x="612" y="393" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#58a6ff"><tspan fill="#484f58">.</tspan> Stars:</text>
@@ -92,16 +92,16 @@
 
   <text x="342" y="433" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#58a6ff"><tspan fill="#484f58">.</tspan> Contributions:</text>
   <line x1="465.5" y1="429.5" x2="559.6" y2="429.5" stroke="#3b434b" stroke-width="1.2" stroke-dasharray="1.5 5.5" />
-  <text x="582" y="433" text-anchor="end" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#e6edf3">97</text>
+  <text x="582" y="433" text-anchor="end" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#e6edf3">99</text>
   <text x="597" y="433" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#30363d">|</text>
 
   <text x="612" y="433" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#58a6ff"><tspan fill="#484f58">.</tspan> Active days:</text>
   <line x1="721.1" y1="429.5" x2="829.6" y2="429.5" stroke="#3b434b" stroke-width="1.2" stroke-dasharray="1.5 5.5" />
-  <text x="852" y="433" text-anchor="end" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#e6edf3">27</text>
+  <text x="852" y="433" text-anchor="end" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#e6edf3">28</text>
 
   <text x="342" y="453" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#58a6ff"><tspan fill="#484f58">.</tspan> Streak:</text>
   <line x1="415.0" y1="449.5" x2="559.6" y2="449.5" stroke="#3b434b" stroke-width="1.2" stroke-dasharray="1.5 5.5" />
-  <text x="582" y="453" text-anchor="end" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#e6edf3">0d</text>
+  <text x="582" y="453" text-anchor="end" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#e6edf3">1d</text>
   <text x="597" y="453" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#30363d">|</text>
 
   <text x="612" y="453" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#58a6ff"><tspan fill="#484f58">.</tspan> Best streak:</text>
